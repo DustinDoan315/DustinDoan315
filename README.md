@@ -11,30 +11,26 @@
 - 🔄 Open to collaboration and always exploring new technical frontiers.
 - 🚀 Bridging mobile development with emerging blockchain solutions.
 
+## Featured Work
+
+| Project | What it does |
+| --- | --- |
+| [Keelmark CLI](https://github.com/DustinDoan315/keelmark-cli) | Release checks for App Store and Google Play apps. |
+| [Copyshape](https://github.com/DustinDoan315/copyshape) | On-device OCR for copying text you can't select on macOS. |
+
 ## 📊 GitHub Stats
 
-<a href="https://github.com/DustinDoan315">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DustinDoan315&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DustinDoan315&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-</a>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=DustinDoan315&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 ## 🛠️ Core Technologies
-<img align="left" alt="React Native" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react-native/react-native.png" />
-<img align="left" alt="Expo" width="26px" src="https://blog.kakaocdn.net/dn/dTf2xp/btsIRxOocZw/onKt7pPNl0L0BVQ3uxP4QK/img.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="TypeScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" />
-<img align="left" alt="AI/ML" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tensorflow/tensorflow.png" />
-<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<br />
-<br />
+
+| Area | Technologies |
+| --- | --- |
+| Mobile | React Native, Expo |
+| Languages | JavaScript, TypeScript |
+| Backend & data | Node.js, GraphQL, MySQL, MongoDB |
+| AI & tools | AI/ML, Git, Visual Studio Code, Terminal |
 
 ## 🔍 Current Focus
 
